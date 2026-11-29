@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>CYAN-08's Homepage</title>
-  <link>https://cyan-08.github.io/suanhulive/</link>
+  <link>https://suanhu.dotlo.org/</link>
   <description>CYAN-08 的个人空间。喜欢青色、Undertale、Minecraft，偶尔写写小说。</description>
   <language>zh-CN</language>
   <lastBuildDate>Mon, 24 Nov 2026 12:00:00 +0800</lastBuildDate>
-  <atom:link href="https://cyan-08.github.io/suanhulive/feed.xml" rel="self" type="application/rss+xml" />
+  <atom:link href="https://suanhu.dotlo.org/feed.xml" rel="self" type="application/rss+xml" />
 
   <!-- 博客文章 2 (最新) -->
   <item>
     <title>谁说静态网站不能写博客的？我第一个反对</title>
-    <link>https://cyan-08.github.io/suanhulive/blog-2.html</link>
-    <guid>https://cyan-08.github.io/suanhulive/blog-2.html</guid>
+    <link>https://suanhu.dotlo.org/blog-2.html</link>
+    <guid>https://suanhu.dotlo.org/blog-2.html</guid>
     <pubDate>Mon, 15 Nov 2026 12:00:00 +0800</pubDate>
     <description>看到网上有人吐槽静态网站不能写博客，作为一个 Web 1.0 极客，我第一个反对！</description>
   </item>
@@ -20,8 +20,8 @@
   <!-- 博客文章 1 -->
   <item>
     <title>如何用 Github 零成本开发网站？</title>
-    <link>https://cyan-08.github.io/suanhulive/blog-1.html</link>
-    <guid>https://cyan-08.github.io/suanhulive/blog-1.html</guid>
+    <link>https://suanhu.dotlo.org/blog-1.html</link>
+    <guid>https://suanhu.dotlo.org/blog-1.html</guid>
     <pubDate>Sun, 15 Nov 2026 12:00:00 +0800</pubDate>
     <description>白嫖 GitHub 服务器，用最纯粹的技术搭建自己的个人网站。</description>
   </item>
